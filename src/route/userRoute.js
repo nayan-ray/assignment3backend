@@ -13,5 +13,6 @@ userRoute.get("/users/:id", isLoggedIn, userController.getUser);
 userRoute.put("/users/:id", isLoggedIn, userController.updateUser);
 userRoute.delete("/users/:id", isLoggedIn, userController.deleteUser);
 
+
 //exporting user route
 export default userRoute;
